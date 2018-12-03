@@ -1,7 +1,8 @@
-<pre>
+
 <h1>Welcome to the BinXin wiki!</h1>
 <h2>GIT的一些常见用法</h2>
 <h3>
+<pre>
 //1.添加上游仓库信息
 git remote add upstream http://10.12.15.30/development/XXX.git 
 
@@ -39,11 +40,11 @@ git remote -vv
 
 //13.如果本地代码，已经关联了远程分支，则需要先解除关联 (注意!!!)
 git remote remove origin
-</h3>
 </pre>
-<pre>
+</h3>
 <h2>JS的一些基本用法</h2>
 <h3>
+<pre>
 1.JavaScript把null、undefined、0、NaN和空字符串''视为false，其他值一概视为true，因此上述代码条件判断的结果是true。
 2.如果没有return语句，函数执行完毕后也会返回结果，只是结果为undefined。
 3.由于JavaScript的函数也是一个对象，上述定义的abs()函数实际上是一个函数对象，而函数名abs可以视为指向该函数的变量。
@@ -61,10 +62,10 @@ git remote remove origin
 	abs(); // 0
 	abs(10); // 10
 	abs(-9); // 9
-</h3>
 </pre>
-<pre>
+</h3>
 <h3>
+<pre>
 6.由于JavaScript函数允许接收任意个参数，于是我们就不得不用arguments来获取所有参数
 	function foo(a, b) {
 		var i, rest = [];
@@ -82,10 +83,10 @@ git remote remove origin
 	b = 2
 	["3", "4", "5"] // 获取到传入函数的其他的参数
 为了获取除了已定义参数a、b之外的参数，我们不得不用arguments，并且循环要从索引2开始以便排除前两个参数，这种写法很别扭，只是为了获得额外的rest参数
-</h3>
 </pre>
-<pre>
+</h3>
 <h3>
+<pre>
 7.要小心了，由于JavaScript引擎在行末自动添加分号的机制，上面的代码实际上变成了
 	function foo() {
 		return        // 自动添加了分号，相当于return undefined;
@@ -137,5 +138,21 @@ git remote remove origin
 	f1 === f2; // false
 	f1()和f2()的调用结果互不影响。
 18.箭头函数完全修复了this的指向，this总是指向词法作用域，也就是外层调用者obj	
-</h3>
 </pre>
+</h3>
+<h2>正则表达式</h2>
+<h3>
+<pre>
+// 两个特殊的符号'^'和'$'。他们的作用是分别指出一个字符串的开始和结束;
+// '.'可以替代任何字符;
+// 下面这三个符号，表示一个或一序列字符重复出现的次数
+// '*'表示“没有或更多”
+// '+'表示一次或更多
+// '?'表示没有或一次
+// ^ 表示打头的字符要匹配紧跟^后面的规则
+// $ 表示打头的字符要匹配紧靠$前面的规则
+// [ ] 中的内容是可选字符集
+// [0-9] 表示要求字符范围在0-9之间
+// {1,20}表示数字字符串长度合法为1到20，即为[0-9]中的字符出现次数的范围是1到20次
+</pre>
+</h3>
